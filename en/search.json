@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "blogs/blog2/index.html",
+    "href": "blogs/blog2/index.html",
+    "title": "Blog 2",
+    "section": "",
+    "text": "Blog 2\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "blogs/index.html",
+    "href": "blogs/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nTitle\n\n\n\nCategories\n\n\n\nDate\n\n\n\n\n\n\n\n\nBlog 1\n\n\ncategory 1\n\n\nJan 2, 2026\n\n\n\n\n\n\nBlog 2\n\n\ncategory 4, category 5\n\n\nJan 2, 2026\n\n\n\n\n\n\nNo matching items\n Back to top"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "Home page content\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "CV content\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "blogs/blog1/index.html",
+    "href": "blogs/blog1/index.html",
+    "title": "Blog 1",
+    "section": "",
+    "text": "BLog 1\n\n\n\n Back to top"
+  }
+]
