@@ -1,0 +1,24 @@
+---
+format:
+  html:
+    minimal: true # Skips loading the full navbar/theme for speed
+---
+
+Welcome to my bilingual site!
+
+:::: {.grid}
+
+::: {.g-col-6}
+
+Go to the [English site](./en/index.html)
+
+
+:::
+
+::: {.g-col-6}
+
+Aller sur le [site français](./fr/index.html)
+
+:::
+
+::::
